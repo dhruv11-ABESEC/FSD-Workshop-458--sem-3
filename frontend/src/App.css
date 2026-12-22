@@ -1,0 +1,52 @@
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e3edff, #f5f7fb);
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card {
+    min-height: 120px;
+    border: none;
+    border-left: 4px solid #0d6efd;
+    transition: 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.search-input {
+    max-width: 260px;
+}
+
+.nav-link {
+    margin-right: 8px;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+}
+
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 25px 18px;
+    }
+}
